@@ -1,0 +1,10 @@
+# ML/DL course project dependencies
+pandas>=2.1
+numpy>=1.26
+scikit-learn>=1.3
+joblib>=1.4
+matplotlib>=3.7
+torch>=2.6
+requests>=2.31
+beautifulsoup4>=4.12
+pytest>=8.0

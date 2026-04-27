@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+
+# Training outputs
+models_lstm*/
+course_eval/
+course_outputs/
+comparison_output/
+backtest_output/
+logs/
+
+# Data artifacts
+*.db
+*.sqlite
+*.npz
+*.pt
+*.pth
